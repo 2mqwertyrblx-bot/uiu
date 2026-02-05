@@ -1,4 +1,4 @@
-import React from "react";
+import React, { ReactNode } from "react";
 
 const Terms = () => {
   return (
@@ -155,21 +155,21 @@ const Terms = () => {
   );
 };
 
-const Section = ({ children }) => (
+const Section = ({ children }: { children: ReactNode }) => (
   <div className="space-y-6">{children}</div>
 );
 
-const SectionTitle = ({ children }) => (
+const SectionTitle = ({ children }: { children: ReactNode }) => (
   <h2 className="text-2xl font-semibold tracking-tight mb-6 bg-gradient-to-r from-purple-400 via-pink-500 to-purple-500 bg-clip-text text-transparent">
     {children}
   </h2>
 );
 
-const List = ({ children }) => (
+const List = ({ children }: { children: ReactNode }) => (
   <div className="space-y-4">{children}</div>
 );
 
-const ListItem = ({ children }) => (
+const ListItem = ({ children }: { children: ReactNode }) => (
   <div className="flex gap-4 items-start">
     <div className="mt-2">
       <div className="h-2 w-2 rounded-full bg-gradient-to-r from-purple-500 via-pink-500 to-purple-500" />
